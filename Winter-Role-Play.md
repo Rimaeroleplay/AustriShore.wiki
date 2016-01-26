@@ -2,9 +2,15 @@
 
 
 **# Austri Shore Winter Role Play**
+
 Current Status: Active
+
 Current Weather: Mild, Chilly and Damp
+
+
+
 
 
 ### ## ### _––––––––––Role Play Begins Below–––––––––––_
 
+(no current role play– please delete and replace with your post upon arrival, edit note required)
