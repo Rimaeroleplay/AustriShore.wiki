@@ -1,4 +1,4 @@
-![Austri Shore Winter](http://images.nationalgeographic.com/wpf/media-live/photos/000/309/cache/svalbard-norway-dovekies-birds_30933_600x450.jpg)
+![Austri Shore Winter](http://images.nationalgeographic.com/wpf/media-live/photos/000/309/cache/svalbard-norway-dovekies-birds_30933_600x450.jpg)<bg>
 **# Austri Shore Winter Role Play**
 Current Status: Active
 Current Weather: Mild, Chilly and Damp
